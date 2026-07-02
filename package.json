@@ -1,0 +1,30 @@
+﻿{
+    "name":  "todo-backend",
+    "version":  "1.0.0",
+    "description":  "",
+    "main":  "src/app.js",
+    "scripts":  {
+                    "start":  "node src/app.js",
+                    "dev":  "nodemon src/app.js",
+                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "type":  "commonjs",
+    "dependencies":  {
+                         "better-sqlite3":  "^12.11.1",
+                         "cors":  "^2.8.6",
+                         "express":  "^5.2.1",
+                         "uuid":  "^14.0.1",
+                         "yup":  "^1.7.1"
+                     },
+    "allowScripts":  {
+                         "better-sqlite3@12.11.1":  true
+                     },
+    "devDependencies":  {
+                            "nodemon":  "^3.1.14"
+                        }
+}
